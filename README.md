@@ -1,50 +1,70 @@
-# 👋 Hi, I'm Whaleys Tech
 
-### AI Automation Engineer | Web Developer | Technology Enthusiast
+<div align="center">
 
-Welcome to my GitHub profile!
+# 👋 WHALEYS TECH
 
-I'm passionate about building practical digital solutions that help businesses automate processes, improve productivity, and solve real-world problems.
+### AI AUTOMATION ENGINEER | WEB DEVELOPER
 
-## 🚀 About Me
+Building intelligent automation and practical digital solutions.
 
-- 🤖 Interested in AI Automation and AI Agents.
-- ⚙️ Building intelligent workflows with n8n.
-- 💻 Developing websites and web applications.
-- ☁️ Exploring Networking and Cloud Computing.
-- 📚 Continuously learning and building practical projects.
-- 🎯 Focused on using technology to solve business problems.
+[![GitHub followers](https://img.shields.io/github/followers/whaleystech?style=social)](https://github.com/whaleystech)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm Whaleys Tech, a technology enthusiast passionate about building intelligent systems, automating business processes, and developing modern web applications.
+
+My focus areas include:
+
+- 🤖 AI Automation and AI Agents
+- ⚙️ n8n Workflow Automation
+- 💻 Full-Stack Web Development
+- ☁️ Networking and Cloud Computing
+- 🔗 API and Application Integrations
 
 ## 🛠️ Technologies & Tools
 
-- **AI & Automation:** n8n, OpenAI, AI Agents
-- **Frontend:** HTML, CSS, JavaScript
-- **Backend:** PHP, Python
-- **Database:** MySQL, Google Sheets
-- **Tools:** Git, GitHub, VS Code, Docker
-- **Cloud:** Cloud Computing, Networking
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 📌 Featured Projects
+## 🚀 Current Projects
 
-### 1. AI Customer Support Automation
-An AI-powered customer support workflow that answers frequently asked questions and forwards complex enquiries for human assistance.
+- AI-powered customer support automation.
+- Automated website email notification systems.
+- Business workflow automation using n8n.
+- Responsive web applications.
 
-### 2. Website Email Automation
-An automated system that captures website form submissions, stores information in Google Sheets, and sends email notifications.
+## 📊 GitHub Statistics
 
-### 3. Event Registration Website
-A responsive event registration application built with HTML, CSS, JavaScript, PHP and MySQL.
+<div align="center">
 
-## 🎯 Current Goals
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=whaleystech&show_icons=true&theme=tokyonight)
 
-- Build advanced AI automation systems.
-- Develop multi-agent AI workflows.
-- Integrate AI with business applications.
-- Improve my software development skills.
-- Build useful projects for real-world businesses.
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=whaleystech&layout=compact&theme=tokyonight)
+
+</div>
+
+## 🎯 Current Learning Goals
+
+- Advanced n8n automation.
+- Multi-agent AI systems.
+- OpenAI API integrations.
+- Cloud infrastructure and deployment.
+- Building scalable business solutions.
 
 ## 🤝 Let's Connect
 
-I'm interested in collaborating on AI automation, web development, and technology projects.
+Interested in AI automation, web development, and technology collaborations.
 
 **Whaleys Tech — Building smarter solutions with technology.**
+
